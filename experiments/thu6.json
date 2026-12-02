@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu4, lặp ảnh thật 3 lần (real 3) để ảnh thật có trọng số lớn hơn 200 ảnh mô phỏng.",
+  "real": 3,
+  "synth": {"count": 200},
+  "augment": {"mosaic": 1.0},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu1, thêm mosaic 1.0 (augmentation nâng cao) để xem ghép 4 ảnh có giúp phát hiện vật nhỏ không.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"mosaic": 1.0},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

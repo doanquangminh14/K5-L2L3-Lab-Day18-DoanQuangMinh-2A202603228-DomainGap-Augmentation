@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu1, thêm lật ngang (fliplr 0.5) để xem augmentation đơn giản có giúp tổng quát hóa sang ảnh thật không.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

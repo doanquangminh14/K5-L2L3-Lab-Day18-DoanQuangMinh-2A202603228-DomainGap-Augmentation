@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu4, đổi màu ảnh mô phỏng theo ảnh train thật (style hist) để giảm lệch màu giữa hai miền.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"mosaic": 1.0},
+  "offline": {"copies": 1, "style": "hist", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
